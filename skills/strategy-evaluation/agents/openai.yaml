@@ -1,0 +1,4 @@
+interface:
+  display_name: "交易策略评价"
+  short_description: "比较 Maker、Taker 与组合的执行质量、净盈利速度、复利增长和样本外证据"
+  default_prompt: "使用 $strategy-evaluation 评估这项策略相对简单对照的净收益、风险与复利增长，并检查过拟合和证据边界。"
