@@ -23,6 +23,10 @@ skills/
     SKILL.md                 # 本机 pi 的逐轮调度、回传、纠偏与独立验收
     references/              # 环境选择、事件协议和轮次记录
     scripts/                 # 保留记录的 runner 与协议/中断测试
+  strategy-evaluation/
+    SKILL.md                 # Maker、Taker 与共享资金组合的策略评价
+    references/              # 成交、盘口、复利与抽样口径
+    agents/                  # Codex 展示与调用提示
   interactive-explainer/
     SKILL.md                 # 交互式 HTML 讲解，可选配音与视频导出
     references/              # HTML 运行、TTS 选择、视频导出与验证
@@ -41,6 +45,8 @@ scripts/
 [Codex Usage skill](skills/codex-usage/SKILL.md) 说明如何核对 app-server 协议，通过 socket 创建或继续会话、选择模型与思考强度，并接收及读回输出。
 
 [Pi Supervision skill](skills/pi-supervision/SKILL.md) 通过持久 RPC stdio 调度本机 pi-coding-agent，支持多轮派工、运行中纠偏与取消，逐轮保留输入、流式事件、文字结果和审查证据。按实际宿主选择工具链，附带 POSIX runner；模型、路径和资源预算按任务指定。
+
+[交易策略评价 skill](skills/strategy-evaluation/SKILL.md) 用于复盘成交、比较策略与审查样本外证据。按项目约束评估真实执行、净盈利速度和复利增长，保留 `$strategy-evaluation` 调用名。
 
 [交互式讲解与视频 skill](skills/interactive-explainer/SKILL.md) 将交互式 HTML 作为独立交付物，按需要选择 Edge TTS、CosyVoice3 或已有录音，并从同一场景导出讲解视频。
 
